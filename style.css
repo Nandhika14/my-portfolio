@@ -1,0 +1,97 @@
+:root {
+    --primary: #007bff;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --accent: #38bdf8;
+    --glass: rgba(255, 255, 255, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--dark);
+    color: var(--light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: rgba(15, 23, 42, 0.95);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.logo { font-size: 1.5rem; font-weight: 700; letter-spacing: 1px; }
+.logo span { color: var(--primary); }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 30px; }
+.nav-links a { text-decoration: none; color: var(--light); transition: 0.3s; }
+.nav-links a:hover { color: var(--primary); }
+
+header {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle at top right, #1e293b, #0f172a);
+    padding: 0 10%;
+}
+
+.hero-content h1 { font-size: 4rem; margin-bottom: 10px; }
+.highlight { color: var(--primary); }
+.hero-content h3 { font-size: 1.5rem; color: var(--accent); margin-bottom: 20px; }
+.hero-content p { max-width: 700px; margin: 0 auto 30px; opacity: 0.8; }
+
+.btn { padding: 12px 30px; background: var(--primary); color: white; text-decoration: none; border-radius: 30px; display: inline-block; transition: 0.3s; font-weight: 600; }
+.btn-outline { padding: 12px 30px; border: 2px solid var(--primary); color: white; text-decoration: none; border-radius: 30px; display: inline-block; margin-left: 15px; transition: 0.3s; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,123,255,0.3); }
+
+.section { padding: 80px 10%; }
+.bg-alt { background-color: #161e2d; }
+.section-title { font-size: 2.5rem; margin-bottom: 50px; text-align: center; }
+
+.timeline { max-width: 800px; margin: 0 auto; border-left: 2px solid var(--primary); padding-left: 30px; }
+.timeline-item { margin-bottom: 40px; position: relative; }
+.timeline-item::before { content: ''; position: absolute; left: -41px; top: 5px; width: 20px; height: 20px; background: var(--primary); border-radius: 50%; }
+.year { font-weight: bold; color: var(--accent); }
+.grade { font-style: italic; color: #94a3b8; font-size: 0.9rem; }
+
+.intern-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+.intern-card { background: var(--glass); padding: 20px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.1); transition: 0.3s; }
+.intern-card:hover { border-color: var(--primary); transform: translateY(-5px); }
+.date { font-size: 0.8rem; color: var(--accent); font-weight: bold; }
+
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.project-card { background: #1e293b; border-radius: 15px; padding: 30px; border: 1px solid rgba(255,255,255,0.05); transition: 0.4s; }
+.project-card:hover { border-color: var(--primary); transform: scale(1.02); }
+.tech-stack { margin-top: 15px; }
+.tech-tag { background: rgba(0, 123, 255, 0.2); color: var(--accent); padding: 4px 12px; border-radius: 15px; font-size: 0.75rem; margin-right: 5px; }
+
+.cert-container { max-width: 600px; margin: 0 auto; }
+.cert-item { margin-bottom: 15px; font-size: 1.1rem; }
+.cert-item i { color: #ffc107; margin-right: 10px; }
+
+footer { padding: 60px 10% 30px; text-align: center; background: #070b14; }
+.contact-info p { margin: 10px 0; }
+.social-icons { margin: 25px 0; }
+.social-icons a { color: white; font-size: 1.8rem; margin: 0 15px; transition: 0.3s; }
+.social-icons a:hover { color: var(--primary); }
+.copyright { font-size: 0.8rem; opacity: 0.5; margin-top: 40px; }
+
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hero-content h1 { font-size: 2.5rem; }
+    .btn-outline { margin-left: 0; margin-top: 10px; }
+}
